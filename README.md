@@ -1,12 +1,7 @@
 # EXPERIMENT--01-ALP-FOR-8086
-Name :
-Roll no 
-Date of experiment :
-
-
-
-
-
+Name :muthurevula sahithi
+Roll no :212224040208
+Date of experiment :10-12-2026
 ## Aim: To Write and execute ALP on fundamental arithmetic and logical operations
 ## Components required: 8086  emulator 
 ## Theory 
@@ -76,30 +71,58 @@ Running The Emulator (emu8086) Intro 8086 Microprocessor Emulator, also known as
 
 
 ## Programs for arithmetic  operations
-
 ## Addition  of 8 bit ALP 
-
-
-
+```
+org 100h
+MOV AX,0111H
+MOV BX,0101H
+ADD AX,BX
+MOV [2000H], AX
+ret
+```
 ## Output  
+<img width="1032" height="582" alt="image" src="https://github.com/user-attachments/assets/3177e5d0-5e17-4c1d-aace-72a3252d5fa4" />
  
 ## Subtraction   of 8 bit numbers  ALP 
- 
+```
+org 100h
+MOV AX,0000H
+MOV BX,0010H
+SUB AX,BX
+MOV [2002H], AX     
+ret
+``` 
 ## Output  
+<img width="1041" height="570" alt="image" src="https://github.com/user-attachments/assets/e3c9151d-a83e-4fc2-a43d-3b9e5d8cfcc3" />
+
 ## Multiplication alp 
+```
+org 100h
+MOV AX,0011H
+MOV BX,0100H
+MUL BX
+MOV [2004H], AX
+ret
+```
  ## Output  
 
+<img width="1037" height="552" alt="image" src="https://github.com/user-attachments/assets/23bd46d2-6b1f-4bb3-adf7-b113eb0f0c9a" />
 
 ## Division alp 
-
+```
+org 100h
+MOV AX,0101H
+MOV BX,0110H
+DIV BX
+MOV [2006H], AX     
+ret
+```
 ## Output  
 
+<img width="1037" height="557" alt="image" src="https://github.com/user-attachments/assets/982c93c4-7fb8-4bf3-91ec-5cab1ebe6cd2" />
 
 ## Result :
- 
-
-
-
+Interfacing a digital output with ARM microcontroller is executed and the results are verified.
 
 
 
